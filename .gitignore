@@ -1,0 +1,20 @@
+# System / WSL files
+.*
+!.gitignore
+
+# SSH & user data
+.ssh/
+.bash*
+.profile
+.viminfo
+.lesshst
+.gitconfig
+
+# Logs & cache
+.cache/
+.landscape/
+.motd*
+.wsl-config
+
+# History files
+*_history

@@ -1,0 +1,7 @@
+Detection Command Used:
+
+sudo grep "Failed password" /var/log/auth.log | wc -l
+
+Result:
+4 failed SSH login attempts detected.
+
