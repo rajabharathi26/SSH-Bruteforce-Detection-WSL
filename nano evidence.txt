@@ -1,0 +1,7 @@
+NOTE:
+Fail2Ban correctly detects SSH authentication failures.
+In WSL environments, loopback addresses (localhost / ::1) are not banned by design.
+This behavior is expected due to WSL's virtualized network stack.
+
+Mitigation:
+In a real server or cloud VM, Fail2Ban will block external IPs after repeated failures.
